@@ -6,7 +6,7 @@ from docx import Document
 from docx.shared import Pt
 
 # 🔹 1. CONFIGURATION
-API_KEY = "AIzaSyARzXY04HFwHtSF-cCeEIdVUwq16TCebwI"
+API_KEY = " "
 genai.configure(api_key=API_KEY)
 model = genai.GenerativeModel('gemini-2.5-flash')
 
